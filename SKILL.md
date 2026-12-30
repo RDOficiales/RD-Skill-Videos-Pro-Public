@@ -136,6 +136,8 @@ Ak tout métadonnées (Rito 29 desanm 2026, 17:46): lè videyo a fini kreye, ski
 ## Minyati pro nan rezilta métadonnées (Rito 29 desanm 2026)
 Lè videyo fini, nan menm rezilta ak tout métadonnées yo, pwopoze minyati professionnel dapre skript la: vizaj sijè a gwo, tèks an gra 2-6 mo pi klikab, ekleraj koulè sinema, fon fonse/flou, lizib sou telefòn. Style sa a chak fwa, pa poster plat.
 
+**Modèl ofisyèl « minyati pro » (Rito 30 desanm 2026) : minyati Kylie Arellano a** (« Se minyati sa ki pro an… se skill mw an pou ou fè minyati sou li »). Tout minyati pro RD Skill fèt sou konpozisyon sa a: vizaj reyèl sijè a gwo agoch tout wotè a, afiche « MISSING/DISPARU » ak ti foto nwa-blan + tanpon wouj anwo agoch dèyè vizaj la, non/mo kle an blan anwo adwat, sèn istwa a adwat an plen aksyon ak flèch wouj sou detay kle a, bande wouj bwòs anba ak tèks prensipal 2 liy (blan anwo, jòn anba, lèt an gra trè gwo), ti bande blan bwòs anba nèt ak hook la an nwa + mo kle an wouj. Referans imaj la: `~/workspace/custom-skills/professional-youtube-thumbnail-designer/references/kylie-arellano-minyati-pro-model.jpg` — gade l anvan chak minyati pro, kopye konpozisyon an. Si yon eleman manke, se pa minyati pro a: refè l anvan montre/aplike. Minyati user bay li menm sèvi egzakteman, janm ranplase.
+
 ## Chapit ekran nwa tranzisyon fondu (Rito 29 desanm 2026)
 Tout videyo RD Skill dwe divize an pati/chapit. Chak pati kòmanse ak ekran nwa, tranzisyon fondu pou antre, teks pati ki pral vini an ekri sou fond nwa a, epi tranzisyon fondu ankò pou soti nan chapit la. Obligatwa nan tout videyo, pa kèk sèlman.
 Teks chapit sou ekran nwa: jòn an gra, pro, pa twò gwo (Rito 29 desanm 2026).
@@ -149,3 +151,5 @@ Apre enstalasyon, anvan kesyon style videyo yo, mande user an mete non paj rezo 
 
 ## 3 minyati + métadonnées pa default (Rito 29 desanm 2026)
 Apre videyo fini kreye, skill la bay user an otomatikman 3 minyati diferan (style, ang, design diferan, tout pro sinematik vizaj gwo tèks an gra) + tout métadonnées videyo a, san user an pa bezwen mande. Minyati yo ak métadonnées yo dwe fini anvan notifikasyon « fini » an sonnen.
+Depi skill la di « fini/temine », tout bagay dwe pare: videyo MP4, 3 minyati, tout métadonnées (Rito 29 desanm 2026).
+Pibliye nan flux abonman: pa janm aktive l sou chèn Rito yo lè w ap pibliye (Rito 29 desanm 2026).
