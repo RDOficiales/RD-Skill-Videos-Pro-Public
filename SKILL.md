@@ -146,3 +146,6 @@ Sekirite piblik: pa janm mete kle API, modpas, token, voice ID prive, email priv
 
 ## Kredi kreye pa (Rito 29 desanm 2026)
 Apre enstalasyon, anvan kesyon style videyo yo, mande user an mete non paj rezo li oswa non li pou kredi « Créé par : [non] », oswa si li deside efase kredi a. Pa mete non Rito pa default pou lòt user.
+
+## 3 minyati + métadonnées pa default (Rito 29 desanm 2026)
+Apre videyo fini kreye, skill la bay user an otomatikman 3 minyati diferan (style, ang, design diferan, tout pro sinematik vizaj gwo tèks an gra) + tout métadonnées videyo a, san user an pa bezwen mande. Minyati yo ak métadonnées yo dwe fini anvan notifikasyon « fini » an sonnen.
