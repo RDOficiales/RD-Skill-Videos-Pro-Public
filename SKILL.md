@@ -143,3 +143,6 @@ Style chapit ofisyèl RD Skill: « Chapit Nwa Jòn Pro » — ekran nwa, fondu a
 Chapit Nwa Jòn Pro obligatwa pa default nan tout videyo RD Skill, depi user an pa di lòt bagay (Rito 29 desanm 2026).
 
 Sekirite piblik: pa janm mete kle API, modpas, token, voice ID prive, email prive nan skill piblik la; chak user mete pwòp kle li an sekirite.
+
+## Kredi kreye pa (Rito 29 desanm 2026)
+Apre enstalasyon, anvan kesyon style videyo yo, mande user an mete non paj rezo li oswa non li pou kredi « Créé par : [non] », oswa si li deside efase kredi a. Pa mete non Rito pa default pou lòt user.
